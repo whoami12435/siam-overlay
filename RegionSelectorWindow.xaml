@@ -1,0 +1,47 @@
+<Window x:Class="ThaiWindowTranslator.RegionSelectorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="เลือกโซนที่ต้องการแปล"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="#55000000"
+        Topmost="True"
+        ShowInTaskbar="False"
+        Cursor="Cross"
+        KeyDown="Window_KeyDown"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        MouseMove="Window_MouseMove"
+        MouseLeftButtonUp="Window_MouseLeftButtonUp">
+    <Canvas x:Name="RootCanvas">
+        <Border x:Name="HintBanner"
+                Canvas.Left="40"
+                Canvas.Top="30"
+                Background="#EE0F172A"
+                BorderBrush="#38BDF8"
+                BorderThickness="1.5"
+                CornerRadius="10"
+                Padding="16,10"
+                IsHitTestVisible="False">
+            <StackPanel>
+                <TextBlock Text="✂️ คลิกซ้ายค้างแล้วลากคลุมโซนที่ต้องการแปลทับ (เช่น กล่องบทพูด หรือพื้นที่เมนู)"
+                           Foreground="#F8FAFC"
+                           FontFamily="Leelawadee UI, Segoe UI"
+                           FontSize="15"
+                           FontWeight="Bold"/>
+                <TextBlock Text="กดปุ่ม ESC เพื่อยกเลิกและกลับไปใช้โหมดแปลทั้งหน้าต่าง"
+                           Foreground="#94A3B8"
+                           FontFamily="Leelawadee UI, Segoe UI"
+                           FontSize="12.5"
+                           Margin="0,3,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <Border x:Name="SelectionBox"
+                BorderBrush="#38BDF8"
+                BorderThickness="2.5"
+                Background="#2838BDF8"
+                CornerRadius="4"
+                Visibility="Collapsed"
+                IsHitTestVisible="False"/>
+    </Canvas>
+</Window>
